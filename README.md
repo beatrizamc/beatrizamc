@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  📫 <a href="mailto:beatrizamaralcrn@gmail.com">beatrizamaralcrn@gmail.com</a> · <a href="https://www.linkedin.com/in/beatrizamcarneiro/">LinkedIn</a>
+  📫 <a href="mailto:beatrizamaraleng@gmail.com">beatrizamaraleng@gmail.com</a> · <a href="https://www.linkedin.com/in/beatrizamcarneiro/">LinkedIn</a>
 </p>
 
 ---
